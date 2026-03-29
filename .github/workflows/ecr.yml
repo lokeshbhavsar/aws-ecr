@@ -6,7 +6,7 @@ on:
       - main
 
 env:
-  AWS_REGION: us-east-1f
+  AWS_REGION: us-east-1
   ECR_REPOSITORY: myfirstecr
   ECR_REGISTRY: 348888692194.dkr.ecr.us-east-1.amazonaws.com
 
